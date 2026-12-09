@@ -3,14 +3,14 @@
 https://stream-290.surfernetwork.com/rtk4pzcome3vv                                        Classic Pan SP 76.7MHz
 https://stm14.xcast.com.br:10338/stream                	                                  Classic Pan Sorocaba 105.9MHz
 https://stream-280.surfernetwork.com/c45wbq2us3buv                                        Jovem Pan SP 101.5MHz
-https://hts04.brascast.com:10226/live      			                          Jovem Pan Bauru 95.5MHz 
+https://hts04.brascast.com:10226/live      			                                          Jovem Pan Bauru 95.5MHz 
 https://antenaone.crossradio.com.br/stream                                                Antena 1 SP 94.7MHz
-https://str.iaradio.com.br/listen/96fmbauru/mp3         	                          96FM Bauru 96.9MHz 
-http://cast2.hoost.com.br:8456/stream      			                          94FM Bauru 94.5MHz
-https://audio.tv.unesp.br/unespfm				                          UNESP FM Bauru 105.7MHz
+https://str.iaradio.com.br/listen/96fmbauru/mp3         	                                96FM Bauru 96.9MHz 
+http://cast2.hoost.com.br:8456/stream      			                                          94FM Bauru 94.5MHz
+https://audio.tv.unesp.br/unespfm				                                                  UNESP FM Bauru 105.7MHz
 https://streaming.ei3.com.br/radio/8010/stream                                            Cultura FM Botucatu 93.1MHz
 https://live3.livemus.com.br:27296/stream                                                 Educativa FM Piracicaba 105.9MHz
-https://ice.fabricahost.com.br/divisafm         		                          Divisa FM Ourinhos 93.3MHz
+https://ice.fabricahost.com.br/divisafm         		                                      Divisa FM Ourinhos 93.3MHz
 https://aparecida.jmvstream.com/stream                                                    Radio Aparecida 104.3MHz
 https://24413.live.streamtheworld.com/RADIO_KISSFM_ADP_SC                                 Kiss FM SP 92.5MHz
 https://streaming.fox.srv.br:8034/stream                                                  Kiss FM Ribeirao Preto 105.3MHz
@@ -20,7 +20,7 @@ https://servidor20-4.brlogic.com:7132/live                                      
 https://24483.live.streamtheworld.com/MIXFM_SAOPAULOAAC.aac                               Mix FM SP 106.3MHz
 https://27323.live.streamtheworld.com/MIXFM_CAMPINASAAC.aac                               Mix FM Campinas 101.1MHz
 https://27583.live.streamtheworld.com/MIXFM_CPAULISTAAAC.aac                              Mix FM Centro Paulista 106.5MHz
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac	  89FM SP 89.1MHz
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac	    89FM SP 89.1MHz
 https://26453.live.streamtheworld.com/SAUDADE_FMAAC.aac	                                  Saudade FM Santos 99.7MHz
 https://flow.emm.usp.br:8008/radiousp-128.mp3                                             Radio USP SP 93.7MHz
 https://24253.live.streamtheworld.com/RADIO_ELDORADOAAC.aac                               Eldorado FM SP 107.9MHz

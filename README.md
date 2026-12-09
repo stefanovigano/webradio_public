@@ -30,8 +30,8 @@
 * V2.09 - Various bugs fixed:
    - Fixed INFO remote key toggle to restore the previous screen on second press.
    - Fixed OLED top bar text truncation when displaying MUTE status.
-   - Fixed OLED scroll width calculation using exact pixel bounds (getTextBounds) for UTF-8 characters.
-   - Fixed DAC mute state sync when changing stations or adjusting volume (VOL+/VOL-).
+   - Fixed OLED scroll width calculation using exact pixel bounds for UTF-8 characters.
+   - Fixed DAC mute state sync when changing stations or adjusting volume.
    - Fixed invalid CSS property (margin-x) in the settings confirmation HTML page.
    - Removed duplicate mDNS initialization.
 * V2.10 - New functions:
@@ -39,7 +39,7 @@
    - Added IR remote POWER key and GPIO button (with debounce) to toggle Stand-by mode.
    - Added centered "STAND-BY" and "POWER ON" status messages on the OLED display during power transitions.
 * V2.11 - Various bugs fixed and audio improvements:
-   - Fixed status LED freezing during WiFi reconnection by calling WiFi.begin() directly without WiFi.disconnect(), allowing fresh channel scans.
+   - Fixed status LED freezing during WiFi reconnection.
    - Fixed audio stream and DAC mute state when WiFi connection drops unexpectedly.
    - Fixed IR remote Play/Stop and station selection commands triggering when WiFi is disconnected.
    - Fixed OLED scroll lag and text alignment when waking up from Stand-by mode.
@@ -57,8 +57,8 @@
    - Optimized internal SRAM usage during OTA and WebServer rendering using scoped JSON parsing and String buffer pre-allocation (reserve).
    - Added PSRAM and free SRAM diagnostics during boot in setup().
 * V2.14 - Security improvements:
-   - Added HTTP Basic Authentication to protect the settings (/config) and save (/save) web routes. ()
-   - Added escapeHTML() sanitization to prevent Cross-Site Scripting (XSS) and HTML layout breaks from special characters.
+   - Added HTTP Basic Authentication to protect the settings (/config) and save (/save) web routes.
+   - Added sanitization to prevent Cross-Site Scripting (XSS) and HTML layout breaks from special characters.
    - Masked the stored Wi-Fi password in the web interface so it is never exposed in the HTML source code.
 * V2.15 - Improvements to the OLED display routine:
    - Fixed OLED display retaining the previous station name when loading an offline or invalid stream.

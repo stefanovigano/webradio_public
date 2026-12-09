@@ -71,7 +71,7 @@
    - Increased OLED_SCROLL_INTERVAL from 35ms to 50ms to reduce I2C bus blocking time during audio playback;
    - Implemented HTTP Chunked Transfer ('sendContent') in handleRoot() and handleConfig() (<512B peak SRAM);
    - Refactored escapeHTML() into a single-pass loop with pre-allocated capacity to eliminate Heap fragmentation;
-* V2.17 - Bug fixes and connection stability improvements:**
+* V2.17 - Bug fixes and connection stability improvements:
    - Fixed isPlaying flag remaining true when audio.connecttohost() fails.
    - Prevented DAC unmuting on IR volume/mute commands when no stream is playing.
    - Isolated SoftAP mode (WIFI_AP) and skipped background Wi-Fi scans in reconnectWiFi() during configuration.

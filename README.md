@@ -80,3 +80,22 @@
    - Stopped playback and muted DAC when selecting an empty station slot.
    - Added Task Watchdog Timer reset during OTA firmware download progress.
    - Eliminated initial AAC stream audio dropouts by prioritizing audio.loop() socket draining and deferring OLED I2C updates during the first 2 seconds of stream buffering.
+
+* V2.18 - Bug fixes and stability improvements:
+   - Fixed WiFi reconnection: the stream now resumes only if the radio was playing (or connecting) when the connection dropped.
+   - Fixed permanent SoftAP lock-up when the router is not ready at boot: with a saved SSID and no client on the AP, the radio restarts after 60 s to retry.
+   - Stream connection timeout now starts after connecttohost() returns (it blocks for up to 8 s).
+   - "Connecting..." frame is drawn on the OLED before the blocking connection starts.
+   - Fixed UP/DOWN station navigation getting stuck on an empty station slot.
+   - Fixed savedStreamTitle staying on "Connecting..." when INFO is toggled during the connection.
+   - Web server is now serviced in Stand-by, so a station started from the Web UI wakes the radio (V2.16 feature).
+   - Station index is validated before waking up from Stand-by.
+   - Pending stream reconnection is cancelled when entering Stand-by (avoids a double connection on wake-up).
+   - Web pages: station rows are sent in small pieces instead of fixed-size snprintf buffers (no truncated HTML on long names/URLs).
+   - /control now answers the browser (303) before the blocking station change.
+   - DAC mute pin is configured at the very beginning of setup() (DAC muted during the whole boot).
+   - A missing OLED no longer halts the radio: it runs headless.
+   - "AP MODE" / 192.168.4.1 are shown only when the SoftAP is really active (otherwise "NO WIFI" / reconnecting message).
+   - IR VOL+/VOL- now also unmute when the volume is already at its limit.
+   - Stop commands (IR OK / Web) clear isPlaying before stopSong().
+   - Update.abort() on failed OTA write; getSystemInfo() MAC is zero-padded (%012llX).

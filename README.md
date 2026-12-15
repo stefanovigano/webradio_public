@@ -104,6 +104,6 @@
 
 * REV.A - Native Hardware.
 * REV.B
-  - Fixed rear connectors space.
+  - Fixed spacing of the rear connectors.
   - Fixed OLED display pinout.
   - Remodeled pannel layout.

@@ -103,6 +103,7 @@
 # Hardware Revision History:
 
 * REV.A - Native Hardware.
-* REV.B - Fixed rear connectors space.
-*       - Fixed OLED display pinout.
-*       - Remodeled pannel layout.
+* REV.B
+  - Fixed rear connectors space.
+  - Fixed OLED display pinout.
+  - Remodeled pannel layout.

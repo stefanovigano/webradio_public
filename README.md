@@ -5,7 +5,7 @@
 * Include Audio Codecs for MP3, AAC, FLAC, WAV, Opus, Vorbis and M4A.
 * Include Over-The-Air (OTA) firmware update support via private GitHub Releases.
 
-# Version History:
+# Firmware Version History:
 
 * V1.00 - Native Software.
 * V1.01 - Added an infrared remote control transmitter to control the Denon AVR-2310.
@@ -99,3 +99,10 @@
    - IR VOL+/VOL- now also unmute when the volume is already at its limit.
    - Stop commands (IR OK / Web) clear isPlaying before stopSong().
    - Update.abort() on failed OTA write; getSystemInfo() MAC is zero-padded (%012llX).
+ 
+# Hardware Revision History:
+
+* REV.A - Native Hardware.
+* REV.B - Fixed rear connectors space.
+*       - Fixed OLED display pinout.
+*       - Remodeled pannel layout.

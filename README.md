@@ -99,6 +99,19 @@
    - IR VOL+/VOL- now also unmute when the volume is already at its limit.
    - Stop commands (IR OK / Web) clear isPlaying before stopSong().
    - Update.abort() on failed OTA write; getSystemInfo() MAC is zero-padded (%012llX).
+  
+  * V2.19 - Cleanup, debug macros and robustness (private OTA and fixed passwords kept):
+   - All Serial debug output now goes through DBG(). With DEBUG_SERIAL = 0 every debug print, Serial.begin() and the debug-only boot delays are removed.
+   - getSystemInfo() is compiled only when DEBUG_SERIAL = 1.
+   - Removed unused code: errorHandler()/debug_errorCode, oledStationName (it was never displayed) and SPDIF_TX_PIN.
+   - Physical POWER button code is kept, but compiled only when HAS_POWER_BUTTON = 1.
+   - Passwords stay fixed in the code: WEB_ADMIN_PASS (web) and AP_PASSWORD (SoftAP). The SoftAP name gets the last MAC bytes (AP_SSID_ADD_MAC).
+   - OTA unchanged: private GitHub release read with the token (GITHUB_API_LATEST / GITHUB_TOKEN).
+   - Last station and volume are restored at boot (saved to flash 30 s after the last change).
+   - Web: CSRF token on /save and /factory, login lockout after 5 failures, input validation (lengths, http/https URLs, UTF-8 safe truncation), "open Wi-Fi" checkbox.
+   - Factory reset: hold FACTORY_RESET_PIN (BOOT button, 6 s) or use the web button.
+   - Stream stall watchdog: reconnects (3 attempts) when the audio input buffer stays empty; then reports the station as offline. The buffer level is read through AudioCompat.h.
+   - setOfflineState() replaces four duplicated "offline" blocks.
  
 # Hardware Revision History:
 

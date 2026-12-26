@@ -100,7 +100,7 @@
    - Stop commands (IR OK / Web) clear isPlaying before stopSong().
    - Update.abort() on failed OTA write; getSystemInfo() MAC is zero-padded (%012llX).
   
-  * V2.19 - Cleanup, debug macros and robustness (private OTA and fixed passwords kept):
+* V2.19 - Cleanup, debug macros and robustness (private OTA and fixed passwords kept):
    - All Serial debug output now goes through DBG(). With DEBUG_SERIAL = 0 every debug print, Serial.begin() and the debug-only boot delays are removed.
    - getSystemInfo() is compiled only when DEBUG_SERIAL = 1.
    - Removed unused code: errorHandler()/debug_errorCode, oledStationName (it was never displayed) and SPDIF_TX_PIN.

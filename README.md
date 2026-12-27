@@ -43,7 +43,7 @@
 # Hardware Revision History:
 
 * REV.A - Native Hardware.
-* REV.B
+* REV.B - Bug fixes:
   - Fixed spacing of the rear connectors.
   - Fixed OLED display pinout.
   - Remodeled pannel layout.

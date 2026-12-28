@@ -39,6 +39,7 @@
 * V2.17 - Bug fixes and connection stability improvements.
 * V2.18 - Bug fixes and stability improvements.
 * V2.19 - Cleanup, debug macros and robustness.
+* V2.21 - Diagnostics and Wi-Fi signal on the display.
  
 # Hardware Revision History:
 

@@ -5,6 +5,7 @@
 * Include Audio Codecs for MP3, AAC, FLAC, WAV, Opus, Vorbis and M4A.
 * Include Over-The-Air (OTA) firmware update support via private GitHub Releases.
 
+
 # Firmware Version History:
 
 * V1.00 - Native Software.
@@ -37,6 +38,7 @@
 * V2.18 - Bug fixes and stability improvements.
 * V2.19 - Cleanup, debug macros and robustness.
 * V2.21 - Added STAT diagnostics and Wi-Fi signal on the OLED display.
+
  
 # Hardware Revision History:
 

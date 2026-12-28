@@ -13,10 +13,7 @@
 * V2.00 - Added Web-Server for WiFi configuration and url's edition.
 * V2.01 - Various bugs fixed. 
 * V2.02 - Fixed the HTML page where the text boxes were misaligned.
-* V2.03 - New functions:
-   - Added MDNS Control (Alias IP: http://webradio.local).
-   - Added fix IP in host network (WebRadio_Config, 192.168.4.1).
-   - Added MUTE function.
+* V2.03 - Added MUTE function and MDNS Control (Alias IP: http://webradio.local).
 * V2.04 - Updated HTML router (Separated the player from the settings) and added status led.
 * V2.05 - Various bugs fixed.
 * V2.06 - Updated OLED display exhibition.

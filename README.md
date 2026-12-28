@@ -25,7 +25,7 @@
 * V2.09 - Various bugs fixed.
 * V2.10 - Added Stand-by power-saving mode.
 * V2.11 - Various bugs fixed and audio improvements.
-* V2.12 - Added Over-The-Air (OTA) firmware update support via private GitHub Releases.
+* V2.12 - Added OTA firmware update support via private GitHub Releases.
 * V2.13 - Diagnostics and bug fixes.
 * V2.14 - Security improvements.
 * V2.15 - Improvements to the OLED display routine.
